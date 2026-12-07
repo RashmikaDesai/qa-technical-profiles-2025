@@ -1,0 +1,14 @@
+{
+  "file": "survey_results_public.csv",
+  "sha256": "2d1f65308877282edfb4470520eabbc08cb499118432a3dcec6a66c086aa2baa",
+  "source": "https://survey.stackoverflow.co/2025/",
+  "python": "3.13.18",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "scikit-learn": "1.6.1",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.10.0"
+  }
+}

@@ -1,0 +1,12 @@
+Proxy dimension,Survey variable,Priority,Interpretive boundary
+QA/test professional identity,DevType,Primary,"Exact role category; identifies testing-oriented respondents, not manual testers."
+Coding experience,YearsCode,Primary,Technical experience proxy; not a direct measure of testing skill.
+Professional work experience,WorkExp,Primary,Professional maturity proxy; not equivalent to professional coding tenure.
+Work-tool breadth,ToolCountWork,Primary,Breadth of reported work tools.
+Programming-language breadth,LanguageHaveWorkedWith,Primary,Possible scripting/development exposure.
+Database exposure,DatabaseHaveWorkedWith,Supplementary,Technical ecosystem exposure.
+Platform/build exposure,PlatformHaveWorkedWith,Primary,Cloud/build/deployment ecosystem exposure.
+Web-framework exposure,WebframeHaveWorkedWith,Supplementary,Web-development ecosystem exposure.
+Development-environment exposure,DevEnvsHaveWorkedWith,Primary,IDE/development-tool ecosystem exposure.
+AI-model breadth,AIModelsHaveWorkedWith,Supplementary,Emerging developer-tool exposure.
+Current AI-tool use,AISelect,Supplementary,Affirmative current use only; explicit non-use is not exposure.

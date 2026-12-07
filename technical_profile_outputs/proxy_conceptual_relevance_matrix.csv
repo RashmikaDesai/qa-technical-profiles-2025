@@ -1,0 +1,9 @@
+Indicator,Source field,Positive evidence rule,Conceptual relevance,Related literature in dissertation,Measurement limitation
+Coding,YearsCode,Positive numerical years,Scripting and code comprehension,Florea et al. (2023); García et al. (2026),Includes education; no test-specific skills or quality
+Work,WorkExp,Positive numerical years,Exposure to professional work contexts,Florea et al. (2023); Evans et al. (2025),Not testing tenure; blank can include zero years
+Language,LanguageHaveWorkedWith,Non-empty reported language list,"Scripting, assertions and data handling",Berihun et al. (2023); García et al. (2026),Development use is not necessarily testing; no proficiency
+Platform,PlatformHaveWorkedWith,Non-empty reported platform list,"Build, deployment and integration context",Yu et al. (2023); Wang et al. (2022),Does not show test integration or CI/CD performance
+Webframe,WebframeHaveWorkedWith,Non-empty reported framework list,Web/API application context,García et al. (2026); Bons et al. (2023),Framework exposure is not API/GUI test design
+DevEnv,DevEnvsHaveWorkedWith,Non-empty reported environment list,"Development, debugging and script maintenance context",García et al. (2026); Khalili et al. (2024),Regular environment use is not debugging or maintenance skill
+AI,AISelect,Yes = current use; No = current non-use,Exposure to AI-supported development practices,Amalfitano et al. (2023); Strandberg et al. (2025),No evidence AI is used for testing or outputs are verified
+Database,DatabaseHaveWorkedWith,Non-empty reported database list,Potential data setup and validation context,Yu et al. (2023); dissertation Chapter 2.6,Indirect conceptual link; no data validation task results

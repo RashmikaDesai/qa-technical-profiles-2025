@@ -1,0 +1,22 @@
+Value,N,Field
+Yes,244,LanguageChoice
+,94,LanguageChoice
+No,5,LanguageChoice
+Yes,185,PlatformChoice
+,97,PlatformChoice
+No,61,PlatformChoice
+Yes,157,WebframeChoice
+,110,WebframeChoice
+No,76,WebframeChoice
+Yes,190,DevEnvsChoice
+,103,DevEnvsChoice
+No,50,DevEnvsChoice
+Yes,171,DatabaseChoice
+,101,DatabaseChoice
+No,71,DatabaseChoice
+"Yes, I use AI tools daily",112,AISelect
+,76,AISelect
+"Yes, I use AI tools weekly",62,AISelect
+"No, and I don't plan to",37,AISelect
+"Yes, I use AI tools monthly or infrequently",32,AISelect
+"No, but I plan to soon",24,AISelect

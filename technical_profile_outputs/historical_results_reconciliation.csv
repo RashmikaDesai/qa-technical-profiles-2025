@@ -1,0 +1,10 @@
+Measure,Previously reported,Current run,Matches
+FDR significant continuous/count tests,4.0,4.0,True
+FDR significant technology tests,8.0,8.0,True
+Baseline higher N,227.0,227.0,True
+Corrected AI higher N,219.0,219.0,True
+No AI higher N,192.0,192.0,True
+Database + corrected AI higher N,190.0,190.0,True
+Historical known 8 components N,195.0,195.0,True
+ROC AUC (rounded),0.668,0.668,True
+Average precision (rounded),0.0165,0.0165,True

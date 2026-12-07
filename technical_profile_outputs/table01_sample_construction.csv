@@ -1,0 +1,5 @@
+Sample,N,Percentage_of_valid_roles
+Total survey responses,49191,
+Responses with valid DevType,43680,100.0
+QA/test respondents,343,0.7852564102564102
+Other respondents with valid DevType,43337,99.21474358974359

@@ -1,0 +1,13 @@
+Specification,Level,Count,Percentage
+Baseline 7-component,Lower,71,20.699708454810494
+Baseline 7-component,Moderate,45,13.119533527696793
+Baseline 7-component,Higher,227,66.1807580174927
+Corrected-AI 7-component,Lower,72,20.99125364431487
+Corrected-AI 7-component,Moderate,52,15.160349854227405
+Corrected-AI 7-component,Higher,219,63.84839650145773
+No-AI 6-component,Lower,92,26.82215743440233
+No-AI 6-component,Moderate,59,17.20116618075802
+No-AI 6-component,Higher,192,55.97667638483965
+Database + corrected-AI 8-component,Lower,71,20.699708454810494
+Database + corrected-AI 8-component,Moderate,82,23.9067055393586
+Database + corrected-AI 8-component,Higher,190,55.393586005830905

@@ -1,0 +1,5 @@
+Specification,Exact agreement,Cohen's kappa
+Baseline 7-component,1.0,1.0
+Corrected-AI 7-component,0.9737609329446064,0.9489617088816877
+No-AI 6-component,0.8367346938775511,0.7039366195012177
+Database + corrected-AI 8-component,0.8862973760932945,0.7966650452970147

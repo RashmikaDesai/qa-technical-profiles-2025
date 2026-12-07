@@ -1,0 +1,49 @@
+Split basis,Specification,Experience group,Profile band,Count,Percentage
+Professional work experience,Baseline 7-component,Under 10 years,Lower,38,21.59090909090909
+Professional work experience,Baseline 7-component,Under 10 years,Moderate,26,14.772727272727273
+Professional work experience,Baseline 7-component,Under 10 years,Higher,112,63.63636363636363
+Professional work experience,Baseline 7-component,10+ years,Lower,26,16.883116883116884
+Professional work experience,Baseline 7-component,10+ years,Moderate,17,11.03896103896104
+Professional work experience,Baseline 7-component,10+ years,Higher,111,72.07792207792208
+Professional work experience,Corrected-AI 7-component,Under 10 years,Lower,38,21.59090909090909
+Professional work experience,Corrected-AI 7-component,Under 10 years,Moderate,30,17.045454545454547
+Professional work experience,Corrected-AI 7-component,Under 10 years,Higher,108,61.36363636363637
+Professional work experience,Corrected-AI 7-component,10+ years,Lower,27,17.532467532467532
+Professional work experience,Corrected-AI 7-component,10+ years,Moderate,20,12.987012987012987
+Professional work experience,Corrected-AI 7-component,10+ years,Higher,107,69.48051948051948
+Professional work experience,No-AI 6-component,Under 10 years,Lower,51,28.977272727272727
+Professional work experience,No-AI 6-component,Under 10 years,Moderate,32,18.181818181818183
+Professional work experience,No-AI 6-component,Under 10 years,Higher,93,52.84090909090909
+Professional work experience,No-AI 6-component,10+ years,Lower,34,22.07792207792208
+Professional work experience,No-AI 6-component,10+ years,Moderate,23,14.935064935064934
+Professional work experience,No-AI 6-component,10+ years,Higher,97,62.98701298701299
+Professional work experience,Database + corrected-AI 8-component,Under 10 years,Lower,37,21.022727272727273
+Professional work experience,Database + corrected-AI 8-component,Under 10 years,Moderate,45,25.568181818181817
+Professional work experience,Database + corrected-AI 8-component,Under 10 years,Higher,94,53.40909090909091
+Professional work experience,Database + corrected-AI 8-component,10+ years,Lower,27,17.532467532467532
+Professional work experience,Database + corrected-AI 8-component,10+ years,Moderate,33,21.428571428571427
+Professional work experience,Database + corrected-AI 8-component,10+ years,Higher,94,61.03896103896104
+Total coding experience,Baseline 7-component,Under 10 years,Lower,37,23.125
+Total coding experience,Baseline 7-component,Under 10 years,Moderate,28,17.5
+Total coding experience,Baseline 7-component,Under 10 years,Higher,95,59.375
+Total coding experience,Baseline 7-component,10+ years,Lower,28,15.909090909090908
+Total coding experience,Baseline 7-component,10+ years,Moderate,17,9.659090909090908
+Total coding experience,Baseline 7-component,10+ years,Higher,131,74.43181818181819
+Total coding experience,Corrected-AI 7-component,Under 10 years,Lower,38,23.75
+Total coding experience,Corrected-AI 7-component,Under 10 years,Moderate,29,18.125
+Total coding experience,Corrected-AI 7-component,Under 10 years,Higher,93,58.125
+Total coding experience,Corrected-AI 7-component,10+ years,Lower,28,15.909090909090908
+Total coding experience,Corrected-AI 7-component,10+ years,Moderate,23,13.068181818181818
+Total coding experience,Corrected-AI 7-component,10+ years,Higher,125,71.02272727272727
+Total coding experience,No-AI 6-component,Under 10 years,Lower,52,32.5
+Total coding experience,No-AI 6-component,Under 10 years,Moderate,33,20.625
+Total coding experience,No-AI 6-component,Under 10 years,Higher,75,46.875
+Total coding experience,No-AI 6-component,10+ years,Lower,34,19.318181818181817
+Total coding experience,No-AI 6-component,10+ years,Moderate,25,14.204545454545455
+Total coding experience,No-AI 6-component,10+ years,Higher,117,66.47727272727273
+Total coding experience,Database + corrected-AI 8-component,Under 10 years,Lower,38,23.75
+Total coding experience,Database + corrected-AI 8-component,Under 10 years,Moderate,42,26.25
+Total coding experience,Database + corrected-AI 8-component,Under 10 years,Higher,80,50.0
+Total coding experience,Database + corrected-AI 8-component,10+ years,Lower,28,15.909090909090908
+Total coding experience,Database + corrected-AI 8-component,10+ years,Moderate,39,22.15909090909091
+Total coding experience,Database + corrected-AI 8-component,10+ years,Higher,109,61.93181818181818

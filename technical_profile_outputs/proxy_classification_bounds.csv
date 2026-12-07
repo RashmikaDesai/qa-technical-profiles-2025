@@ -1,0 +1,3 @@
+Evidence rule,N,Band determined N,Band uncertain N,Definitely higher N,Possibly higher N,Lower bound higher %,Upper bound higher %
+Choice gate,343,238,105,219,323,63.84839650145773,94.16909620991254
+Strict,343,219,124,219,343,63.84839650145773,100.0
