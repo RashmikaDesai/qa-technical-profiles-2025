@@ -2,9 +2,9 @@
 
 Code and outputs for the Master's thesis *Automation-Related Technical Profiles of QA/Test Respondents: A Secondary Analysis of Public Developer Survey Data and Open-Access Software Testing Literature* (Master of Engineering in Computer Science, Gisma University of Applied Sciences, 2026).
 
-The notebook compares respondents of the 2025 Stack Overflow Developer Survey who selected the role "Developer, QA or test" with all other respondents who reported a role. It looks at reported experience and technology use, and it checks how much an exploratory technical-profile score depends on scoring choices and missing answers.
+The notebook compares respondents of the 2025 Stack Overflow Developer Survey who selected the role "Developer, QA or test" with all other respondents who reported a role. It looks at reported experience and technology use, checks how much an exploratory technical-profile score depends on scoring choices and missing answers, and validates the score with a known-groups analysis across job roles and a comparison with published studies.
 
-The survey does not record manual-testing history or test automation performance. The results therefore describe reported technical exposure, not automation skill or readiness.
+The survey does not record manual-testing history or test automation performance. The results therefore describe reported technical exposure, not automation skill or readiness. The validation supports the score as a measure of reported technical exposure, not of individual automation competence.
 
 ## Repository contents
 
@@ -44,7 +44,7 @@ jupyter notebook StackOverflow_2025_Technical_Profile.ipynb
 
 Place the survey CSV or ZIP in the same folder as the notebook before running it.
 
-The analysis was run with Python 3.13, numpy 2.4.6, pandas 2.2.3, scipy 1.16.3, scikit-learn 1.6.1, statsmodels 0.15.0 and matplotlib 3.10.0. Fixed settings: random seed 42, 500 bootstrap resamples, Benjamini–Hochberg FDR at 0.05, and 5-fold stratified cross-validation.
+The analysis was run with Python 3.13, numpy 2.3.5, pandas 2.2.3, scipy 1.17.0, scikit-learn 1.8.0, statsmodels 0.14.6 and matplotlib 3.10.8. Fixed settings: random seed 42, 500 bootstrap resamples, Benjamini–Hochberg FDR at 0.05, and 5-fold stratified cross-validation.
 
 ## Analysis steps
 
@@ -65,7 +65,10 @@ The analysis was run with Python 3.13, numpy 2.4.6, pandas 2.2.3, scipy 1.16.3, 
 | 15 | Agreement between score definitions (Cohen's kappa) | 4.15 |
 | 16A–16E | Indicator relevance, overlap, missing-data bounds, complete-case selection, alternative weights and thresholds | 3.5, 4.15 |
 | 16–17 | Cross-validated logistic regression and coefficients | 4.16 |
-| 18–19 | Saving outputs | – |
+| 18 | Saving the engineered datasets and the technical report | – |
+| 20–21 | Known-groups validation: the same score applied to seven job roles, planned contrasts, sensitivity scenarios and missing-data bounds | 4.17 |
+| 22 | Comparison of the findings with published studies | 5.2 |
+| 23 | Output archive | – |
 
 ## Main results
 
@@ -75,6 +78,8 @@ The analysis was run with Python 3.13, numpy 2.4.6, pandas 2.2.3, scipy 1.16.3, 
 - None of the 12 experience–technology correlations within the QA/test group remained significant after FDR correction.
 - The higher-band share of the exploratory score was 55.39%–66.18% across the four original definitions, and 26.53%–73.47% across alternative weights and thresholds (lower-bound missing-data rule). Under the choice-gate rule, 105 of 343 bands could not be determined.
 - The logistic model reached ROC AUC 0.668 (95% CI 0.636–0.695), average precision 0.0165 and balanced accuracy 0.628.
+- Known-groups validation (25,297 respondents in seven roles): full-stack, back-end, front-end and DevOps respondents scored higher than students and UX/design respondents in all eight planned contrasts (Kruskal–Wallis H = 1452.55; rank-biserial effects 0.301–0.416). The result held without work experience, without AI and with the technology items only. Under the strict complete-case rule only one of the eight contrasts was supported.
+- The comparison with published studies showed partial agreement with Montandon et al. (2021), Dobslaw et al. (2023) and Florea et al. (2023), mixed evidence for García et al. (2026) and no direct comparability with Kato et al. (2025).
 
 ## Outputs and thesis tables/figures
 
@@ -99,6 +104,12 @@ The analysis was run with Python 3.13, numpy 2.4.6, pandas 2.2.3, scipy 1.16.3, 
 | Figure 4 | `figure03_readiness_sensitivity.png` |
 | Figure 5 | `figure04_cross_validated_roc_curve.png` |
 | Figure 6 | `figure05_cross_validated_precision_recall_curve.png` |
+| Table 14 | `validation_role_score_summary.csv` (scenario "Corrected 7 lower bound"; multiply by 7 for points) |
+| Table 15 | `validation_pairwise_contrasts.csv` (scenario "Corrected 7 lower bound") |
+| Table 16 | `validation_hypothesis_summary.csv` |
+| Table 17 | `validation_literature_comparison.csv` |
+| Figure 7 | `figure13_known_groups_means.png` |
+| Section 4.17 (other) | `validation_kruskal_wallis.csv`, `validation_mean_difference_bounds.csv`, `validation_role_indicator_coverage.csv`, `validation_role_band_counts.csv`, `validation_role_band_percentages.csv`, `validation_respondent_scores.csv`, `figure12_known_groups_boxplot.png`, `figure14_known_groups_missingness.png` |
 
 Notes:
 
@@ -109,4 +120,4 @@ Notes:
 
 ## Limitations
 
-The data is self-reported and cross-sectional. One role label covers manual, automation and mixed testers, and the QA/test group is very small compared with the other roles. The exploratory score has no external criterion, so it should not be used to rank or select people.
+The data is self-reported and cross-sectional. One role label covers manual, automation and mixed testers, and the QA/test group is very small compared with the other roles. The score was validated against job roles and published studies, but not against real task performance, so it should not be used to rank or select people.
