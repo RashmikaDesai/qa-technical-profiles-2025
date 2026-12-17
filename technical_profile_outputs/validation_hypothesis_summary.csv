@@ -1,0 +1,13 @@
+Scenario,Supported,Opposite direction,Inconclusive,Not testable
+Corrected 7 lower bound,8,0,0,0
+Gate upper bound,7,0,1,0
+Strict upper bound,4,0,4,0
+Gate available >=5,8,0,0,0
+Strict available >=5,4,0,4,0
+Gate complete,8,0,0,0
+Strict complete,1,0,7,0
+No work lower bound,8,0,0,0
+No AI lower bound,8,0,0,0
+Technology only lower bound,8,0,0,0
+Technology only available >=3,8,0,0,0
+Technology only complete,8,0,0,0

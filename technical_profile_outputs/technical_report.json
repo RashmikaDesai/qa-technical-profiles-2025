@@ -36,15 +36,15 @@
       "Database + corrected-AI 8-component": 55.393586005830905
     },
     "model": {
-      "roc_auc": 0.6679516106430375,
+      "roc_auc": 0.6679517451909709,
       "roc_auc_ci": [
-        0.6360040957309228,
-        0.694883956847181
+        0.6360041252146607,
+        0.6948843009405666
       ],
-      "pr_auc": 0.01646740216974117,
+      "pr_auc": 0.016467409974231545,
       "pr_auc_ci": [
-        0.01376507260481466,
-        0.020663597271755145
+        0.013765074201985632,
+        0.020663600046307518
       ],
       "balanced_accuracy_0_5": 0.6282739969098377,
       "confusion_matrix": {
@@ -60,14 +60,14 @@
     "file": "survey_results_public.csv",
     "sha256": "2d1f65308877282edfb4470520eabbc08cb499118432a3dcec6a66c086aa2baa",
     "source": "https://survey.stackoverflow.co/2025/",
-    "python": "3.13.18",
+    "python": "3.13.5",
     "packages": {
-      "numpy": "2.4.6",
+      "numpy": "2.3.5",
       "pandas": "2.2.3",
-      "scipy": "1.16.3",
-      "scikit-learn": "1.6.1",
-      "statsmodels": "0.15.0",
-      "matplotlib": "3.10.0"
+      "scipy": "1.17.0",
+      "scikit-learn": "1.8.0",
+      "statsmodels": "0.14.6",
+      "matplotlib": "3.10.8"
     }
   },
   "robustness": {
@@ -540,7 +540,7 @@
         "Cohen kappa": 0.1301714578
       }
     ],
-    "criterion_validation": "Not possible: no observed automation competence outcome.",
+    "criterion_validation": "Known-groups evidence supports technical exposure conditionally; criterion validity for observed automation competence remains unestablished because the survey lacks task-performance outcomes.",
     "historical_reconciliation": [
       {
         "Measure": "FDR significant continuous/count tests",
@@ -597,5 +597,108 @@
         "Matches": true
       }
     ]
+  },
+  "known_groups_validation": {
+    "selected_roles_n": 25297,
+    "score": "Corrected seven-component score, equal weights, lower-bound convention; role not a score input",
+    "primary_means_out_of_7": {
+      "Full-stack": 5.271395028742612,
+      "Back-end": 5.108941577560826,
+      "Front-end": 5.041540020263424,
+      "DevOps": 5.238366571699905,
+      "QA/test": 4.790087463556851,
+      "Student": 3.891622340425532,
+      "UX/design": 3.878260869565217
+    },
+    "primary_contrasts_supported": 8,
+    "primary_contrasts_total": 8,
+    "sensitivity": [
+      {
+        "Scenario": "Corrected 7 lower bound",
+        "Supported": 8,
+        "Opposite direction": 0,
+        "Inconclusive": 0,
+        "Not testable": 0
+      },
+      {
+        "Scenario": "Gate upper bound",
+        "Supported": 7,
+        "Opposite direction": 0,
+        "Inconclusive": 1,
+        "Not testable": 0
+      },
+      {
+        "Scenario": "Strict upper bound",
+        "Supported": 4,
+        "Opposite direction": 0,
+        "Inconclusive": 4,
+        "Not testable": 0
+      },
+      {
+        "Scenario": "Gate available >=5",
+        "Supported": 8,
+        "Opposite direction": 0,
+        "Inconclusive": 0,
+        "Not testable": 0
+      },
+      {
+        "Scenario": "Strict available >=5",
+        "Supported": 4,
+        "Opposite direction": 0,
+        "Inconclusive": 4,
+        "Not testable": 0
+      },
+      {
+        "Scenario": "Gate complete",
+        "Supported": 8,
+        "Opposite direction": 0,
+        "Inconclusive": 0,
+        "Not testable": 0
+      },
+      {
+        "Scenario": "Strict complete",
+        "Supported": 1,
+        "Opposite direction": 0,
+        "Inconclusive": 7,
+        "Not testable": 0
+      },
+      {
+        "Scenario": "No work lower bound",
+        "Supported": 8,
+        "Opposite direction": 0,
+        "Inconclusive": 0,
+        "Not testable": 0
+      },
+      {
+        "Scenario": "No AI lower bound",
+        "Supported": 8,
+        "Opposite direction": 0,
+        "Inconclusive": 0,
+        "Not testable": 0
+      },
+      {
+        "Scenario": "Technology only lower bound",
+        "Supported": 8,
+        "Opposite direction": 0,
+        "Inconclusive": 0,
+        "Not testable": 0
+      },
+      {
+        "Scenario": "Technology only available >=3",
+        "Supported": 8,
+        "Opposite direction": 0,
+        "Inconclusive": 0,
+        "Not testable": 0
+      },
+      {
+        "Scenario": "Technology only complete",
+        "Supported": 8,
+        "Opposite direction": 0,
+        "Inconclusive": 0,
+        "Not testable": 0
+      }
+    ],
+    "literature_comparison": "validation_literature_comparison.csv",
+    "conclusion": "Known-groups evidence supports reported technical exposure under the original scoring convention; strict missingness weakens discrimination. Independent literature corroborates occupational patterns, not numerical score calibration or automation competence."
   }
 }

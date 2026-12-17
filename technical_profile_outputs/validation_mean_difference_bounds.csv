@@ -1,0 +1,17 @@
+Rule,Expected higher,Reference,Mean difference lower,Mean difference upper,Interpretation
+Gate,Full-stack,Student,-0.12555298981488516,0.3903740873891559,Direction not identified
+Gate,Full-stack,UX/design,-0.14135350521068268,0.39228286894062947,Direction not identified
+Gate,Back-end,Student,-0.14876062569799753,0.37420825390702095,Direction not identified
+Gate,Back-end,UX/design,-0.16456114109379505,0.3761170354584945,Direction not identified
+Gate,Front-end,Student,-0.1583894195976262,0.38232287595889425,Direction not identified
+Gate,Front-end,UX/design,-0.17418993499342372,0.3842316575103678,Direction not identified
+Gate,DevOps,Student,-0.13027134082098613,0.3669952076423708,Direction not identified
+Gate,DevOps,UX/design,-0.14607185621678365,0.3689039891938444,Direction not identified
+Strict,Full-stack,Student,-0.21768824817354782,0.4246570257284461,Direction not identified
+Strict,Full-stack,UX/design,-0.22706779092496854,0.42656580727991966,Direction not identified
+Strict,Back-end,Student,-0.24089588405666018,0.4235540731273172,Direction not identified
+Strict,Back-end,UX/design,-0.2502754268080809,0.42546285467879075,Direction not identified
+Strict,Front-end,Student,-0.25052467795628885,0.4299419235779419,Direction not identified
+Strict,Front-end,UX/design,-0.2599042207077096,0.4318507051294155,Direction not identified
+Strict,DevOps,Student,-0.22240659917964878,0.42017659415709063,Direction not identified
+Strict,DevOps,UX/design,-0.2317861419310695,0.4220853757085642,Direction not identified
